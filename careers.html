@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Careers - Stackly IT Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <a href="index.html" class="nav-logo"><img src="image.png" alt="Logo" class="logo-img"></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="careers.html" class="active">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+             <li><a href="userlogin.html">User Login</a></li>
+            <li><a href="employeelogin.html">Employee Login</a></li>
+        </ul>
+        <button class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="index.html" onclick="closeMenu()">Home</a>
+        <a href="about.html" onclick="closeMenu()">About</a>
+        <a href="services.html" onclick="closeMenu()">Services</a>
+        <a href="team.html" onclick="closeMenu()">Team</a>
+        <a href="careers.html" onclick="closeMenu()">Careers</a>
+        <a href="contact.html" onclick="closeMenu()">Contact</a>
+         <a href="userlogin.html" onclick="closeMenu()">User Login</a>
+        <a href="employeelogin.html" onclick="closeMenu()">Employee Login</a>
+    </div>
+
+    <!-- CAREERS SECTION -->
+    <section id="careers" style="padding-top: 120px;">
+        <div class="careers-header reveal">
+            <span class="section-tag">// JOIN OUR TEAM</span>
+            <h2 class="section-title">
+                Build Your
+                <span style="background:linear-gradient(135deg,var(--accent-cyan),var(--accent-blue));-webkit-background-clip:text;background-clip:text;color:transparent;">Career at Stackly</span>
+            </h2>
+            <p class="section-sub">Be part of a forward-thinking team that's shaping the future of technology. We're always looking for passionate minds.</p>
+        </div>
+
+        <div class="careers-culture-grid reveal">
+            <div class="culture-card">
+                <div class="culture-icon"><i class="fas fa-lightbulb"></i></div>
+                <h3>Innovation-Driven</h3>
+                <p>Work on cutting-edge technologies and bring bold ideas to life in a supportive environment.</p>
+            </div>
+            <div class="culture-card">
+                <div class="culture-icon"><i class="fas fa-people-group"></i></div>
+                <h3>Collaborative Culture</h3>
+                <p>Join a team where every voice matters and cross-functional collaboration is the norm.</p>
+            </div>
+            <div class="culture-card">
+                <div class="culture-icon"><i class="fas fa-chart-line"></i></div>
+                <h3>Growth Opportunities</h3>
+                <p>Accelerate your career with mentorship programs, training budgets, and clear advancement paths.</p>
+            </div>
+            <div class="culture-card">
+                <div class="culture-icon"><i class="fas fa-scale-balanced"></i></div>
+                <h3>Work-Life Balance</h3>
+                <p>Flexible schedules and remote-friendly policies that respect your personal time and well-being.</p>
+            </div>
+        </div>
+
+        <div class="reveal">
+            <h3 style="text-align:center;margin-bottom:1.5rem;font-size:1.4rem;">Perks & <span style="color:var(--accent-cyan);">Benefits</span></h3>
+        </div>
+        <div class="benefits-grid reveal">
+            <div class="benefit-item"><div class="benefit-dot"></div><span>Competitive Salary</span></div>
+            <div class="benefit-item"><div class="benefit-dot"></div><span>Health Insurance</span></div>
+            <div class="benefit-item"><div class="benefit-dot"></div><span>Flexible Hours</span></div>
+            <div class="benefit-item"><div class="benefit-dot"></div><span>Learning Budget</span></div>
+            <div class="benefit-item"><div class="benefit-dot"></div><span>Stock Options</span></div>
+            <div class="benefit-item"><div class="benefit-dot"></div><span>Remote Friendly</span></div>
+        </div>
+
+        <div class="reveal">
+            <h3 style="text-align:center;margin-bottom:1.5rem;font-size:1.4rem;">Open <span style="color:var(--accent-cyan);">Positions</span></h3>
+        </div>
+        <div class="jobs-grid reveal">
+            <div class="job-card">
+                <h3>Senior Full-Stack Developer</h3>
+                <div class="job-meta">
+                    <span><i class="fas fa-briefcase"></i> Full-time</span>
+                    <span><i class="fas fa-location-dot"></i> Hyderabad</span>
+                </div>
+                <p style="color:var(--text-secondary);font-size:.9rem;margin-bottom:14px;">Build scalable web applications using React, Node.js, and cloud-native architectures.</p>
+                <button class="btn-apply show-404"><i class="fas fa-paper-plane"></i> Apply Now</button>
+            </div>
+            <div class="job-card">
+                <h3>Cloud DevOps Engineer</h3>
+                <div class="job-meta">
+                    <span><i class="fas fa-briefcase"></i> Full-time</span>
+                    <span><i class="fas fa-location-dot"></i> Remote</span>
+                </div>
+                <p style="color:var(--text-secondary);font-size:.9rem;margin-bottom:14px;">Design CI/CD pipelines and manage cloud infrastructure across AWS and GCP.</p>
+                <button class="btn-apply show-404"><i class="fas fa-paper-plane"></i> Apply Now</button>
+            </div>
+            <div class="job-card">
+                <h3>AI / ML Engineer</h3>
+                <div class="job-meta">
+                    <span><i class="fas fa-briefcase"></i> Full-time</span>
+                    <span><i class="fas fa-location-dot"></i> Hyderabad</span>
+                </div>
+                <p style="color:var(--text-secondary);font-size:.9rem;margin-bottom:14px;">Develop and deploy production-grade machine learning models and NLP pipelines.</p>
+                <button class="btn-apply show-404"><i class="fas fa-paper-plane"></i> Apply Now</button>
+            </div>
+            <div class="job-card">
+                <h3>UI/UX Designer</h3>
+                <div class="job-meta">
+                    <span><i class="fas fa-briefcase"></i> Full-time</span>
+                    <span><i class="fas fa-location-dot"></i> Hyderabad</span>
+                </div>
+                <p style="color:var(--text-secondary);font-size:.9rem;margin-bottom:14px;">Create intuitive, accessible, and visually stunning interfaces for web and mobile.</p>
+                <button class="btn-apply show-404"><i class="fas fa-paper-plane"></i> Apply Now</button>
+            </div>
+            <div class="job-card">
+                <h3>Cybersecurity Analyst</h3>
+                <div class="job-meta">
+                    <span><i class="fas fa-briefcase"></i> Full-time</span>
+                    <span><i class="fas fa-location-dot"></i> Hybrid</span>
+                </div>
+                <p style="color:var(--text-secondary);font-size:.9rem;margin-bottom:14px;">Perform security audits, penetration testing, and build robust compliance frameworks.</p>
+                <button class="btn-apply show-404"><i class="fas fa-paper-plane"></i> Apply Now</button>
+            </div>
+        </div>
+
+        <div class="careers-cta reveal">
+            <h3>Don't See the Right Fit?</h3>
+            <p>We're always excited to connect with talented individuals. Send your resume to <a href="mailto:careers@stacklyit.com" style="color:var(--accent-cyan); text-decoration:underline;">careers@stacklyit.com</a></p>
+            <a href="contact.html" class="btn-primary">
+                <i class="fas fa-envelope"></i> Get In Touch
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER (same as team.html) -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo"><img src="image.png" alt="Logo" class="logo-img"></a>
+                <p>Building next-generation digital solutions for businesses that dare to lead.</p>
+                <div class="footer-social">
+                    <a href="#" class="show-404-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="show-404-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" class="show-404-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="show-404-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+               <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html">Software Dev</a></li>
+                    <li><a href="services.html">Cloud & DevOps</a></li>
+                    <li><a href="services.html">AI / ML</a></li>
+                    <li><a href="services.html">Cybersecurity</a></li>
+                    <li><a href="services.html">Data Engineering & Analytics</a></li>
+                    <li><a href="services.html">Mobile App Development</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p style="color:var(--text-secondary);font-size:.92rem;">Stay updated with our latest tech insights.</p>
+                <div class="footer-newsletter">
+                    <input type="email" id="newsletterEmail" placeholder="your@email.com">
+                    <div class="error" id="newsletterError">Please enter a valid email address</div>
+                    <button onclick="subscribeNews()">Subscribe →</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2025 Stackly IT Solutions. All rights reserved.</span>
+            <span>Made with <i class="fas fa-heart" style="color:var(--accent-cyan)"></i> in Hyderabad, India</span>
+            <span>
+                <a href="#" class="show-404-link" style="color:var(--text-secondary)">Privacy</a> &nbsp;
+                <a href="#" class="show-404-link" style="color:var(--text-secondary)">Terms</a>
+            </span>
+        </div>
+    </footer>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMsg"></span>
+    </div>
+
+    <!-- SCROLL TOP -->
+    <button id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- 404 ERROR OVERLAY -->
+    <div id="errorOverlay" class="error-overlay">
+        <div class="error-content">
+            <h1>404</h1>
+            <p>Oops! The page you are looking for does not exist or has been moved.</p>
+            <button class="btn-primary" id="close404Btn">Go Back Home</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

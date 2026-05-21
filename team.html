@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Our Team - Stackly IT Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <a href="index.html" class="nav-logo"><img src="image.png" alt="Logo" class="logo-img"></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="team.html" class="active">Team</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+             <li><a href="userlogin.html">User Login</a></li>
+            <li><a href="employeelogin.html">Employee Login</a></li>
+        </ul>
+        <button class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="index.html" onclick="closeMenu()">Home</a>
+        <a href="about.html" onclick="closeMenu()">About</a>
+        <a href="services.html" onclick="closeMenu()">Services</a>
+        <a href="team.html" onclick="closeMenu()">Team</a>
+        <a href="careers.html" onclick="closeMenu()">Careers</a>
+        <a href="contact.html" onclick="closeMenu()">Contact</a>
+         <a href="userlogin.html" onclick="closeMenu()">User Login</a>
+        <a href="employeelogin.html" onclick="closeMenu()">Employee Login</a>
+    </div>
+
+    <!-- TEAM SECTION -->
+    <section id="team" style="padding-top: 120px;">
+        <div class="team-header reveal">
+            <span class="section-tag">// THE MINDS BEHIND</span>
+            <h2 class="section-title">Meet Our Team</h2>
+            <p class="section-sub">A collective of engineers, designers, and strategists committed to building exceptional digital experiences.</p>
+        </div>
+        <div class="team-grid">
+            <div class="team-card reveal">
+                <div class="team-avatar">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80" alt="Arjun Mehta">
+                </div>
+                <h3>Arjun Mehta</h3>
+                <div class="role">CEO & Founder</div>
+                <p>Visionary leader with expertise in enterprise software strategy.</p>
+                <div class="team-social">
+                    <a href="#" onclick="show404(); return false;"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" onclick="show404(); return false;"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="team-card reveal">
+                <div class="team-avatar">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&q=80" alt="Priya Sharma">
+                </div>
+                <h3>Priya Sharma</h3>
+                <div class="role">CTO</div>
+                <p>Cloud-native architect with deep AWS and GCP expertise.</p>
+                <div class="team-social">
+                     <a href="#" onclick="show404(); return false;"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" onclick="show404(); return false;"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="team-card reveal">
+                <div class="team-avatar">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&q=80" alt="Rahul Verma">
+                </div>
+                <h3>Rahul Verma</h3>
+                <div class="role">Lead AI Engineer</div>
+                <p>ML researcher focused on NLP and production AI pipelines.</p>
+                <div class="team-social">
+                     <a href="#" onclick="show404(); return false;"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" onclick="show404(); return false;"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="team-card reveal">
+                <div class="team-avatar">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&q=80" alt="Neha Kapoor">
+                </div>
+                <h3>Neha Kapoor</h3>
+                <div class="role">Head of Design</div>
+                <p>UI/UX strategist crafting accessible and conversion-focused interfaces.</p>
+                <div class="team-social">
+                    <a href="#" onclick="show404(); return false;"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" onclick="show404(); return false;"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo"><img src="image.png" alt="Logo" class="logo-img"></a>
+                <p>Building next-generation digital solutions for businesses that dare to lead.</p>
+                 <div class="footer-social">
+                    <a href="#" class="show-404-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="show-404-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" class="show-404-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="show-404-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                 <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html">Software Dev</a></li>
+                    <li><a href="services.html">Cloud & DevOps</a></li>
+                    <li><a href="services.html">AI / ML</a></li>
+                    <li><a href="services.html">Cybersecurity</a></li>
+                    <li><a href="services.html">Data Engineering & Analytics</a></li>
+                    <li><a href="services.html">Mobile App Development</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p style="color:var(--text-secondary);font-size:.92rem;">Stay updated with our latest tech insights.</p>
+                <div class="footer-newsletter">
+                    <input type="email" id="newsletterEmail" placeholder="your@email.com">
+                    <div class="error" id="newsletterError">Please enter a valid email address</div>
+                    <button onclick="subscribeNews()">Subscribe →</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2025 Stackly IT Solutions. All rights reserved.</span>
+            <span>Made with <i class="fas fa-heart" style="color:var(--accent-cyan)"></i> in Hyderabad, India</span>
+            <span>
+                <a href="#" class="show-404-link" style="color:var(--text-secondary)">Privacy</a> &nbsp;
+                <a href="#" class="show-404-link" style="color:var(--text-secondary)">Terms</a>
+            </span>
+        </div>
+    </footer>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMsg"></span>
+    </div>
+
+    <!-- SCROLL TOP -->
+    <button id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- 404 ERROR OVERLAY -->
+    <div id="errorOverlay" class="error-overlay">
+        <div class="error-content">
+            <h1>404</h1>
+            <p>Oops! The page you are looking for does not exist or has been moved.</p>
+            <button class="btn-primary" id="close404Btn">Go Back Home</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Contact Us - Stackly IT Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <a href="index.html" class="nav-logo"><img src="image.png" alt="Logo" class="logo-img"></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+             <li><a href="userlogin.html">User Login</a></li>
+            <li><a href="employeelogin.html">Employee Login</a></li>
+        </ul>
+        <button class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="index.html" onclick="closeMenu()">Home</a>
+        <a href="about.html" onclick="closeMenu()">About</a>
+        <a href="services.html" onclick="closeMenu()">Services</a>
+        <a href="team.html" onclick="closeMenu()">Team</a>
+        <a href="careers.html" onclick="closeMenu()">Careers</a>
+        <a href="contact.html" onclick="closeMenu()">Contact</a>
+         <a href="userlogin.html" onclick="closeMenu()">User Login</a>
+        <a href="employeelogin.html" onclick="closeMenu()">Employee Login</a>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" style="padding-top: 120px;">
+        <div class="reveal">
+            <span class="section-tag">// GET IN TOUCH</span>
+            <h2 class="section-title">
+                Let's Build Something
+                <span style="background:linear-gradient(135deg,var(--accent-cyan),var(--accent-blue));-webkit-background-clip:text;background-clip:text;color:transparent;">Great Together</span>
+            </h2>
+            <p class="section-sub">Have a project in mind? Let's discuss how Stackly can help you achieve your technology goals.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <div class="contact-item">
+                    <div class="icon"><i class="fas fa-location-dot"></i></div>
+                    <div>
+                        <h4>Our Office</h4>
+                        <p>HITEC City, Hyderabad, Telangana 500081, India</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h4>Email Us</h4>
+                        <p>hello@stacklyit.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="icon"><i class="fas fa-phone"></i></div>
+                    <div>
+                        <h4>Call Us</h4>
+                        <p>+91 6281115796</p>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80" style="border-radius:18px;border:1px solid var(--border);filter:brightness(.7);" alt="Office">
+            </div>
+            <div class="contact-form reveal">
+                <h3>Send A Message</h3>
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name</label>
+                            <input type="text" id="firstName" placeholder="Arjun" class="alpha-only">
+                            <div class="error" id="firstNameError">Only alphabets allowed</div>
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name</label>
+                            <input type="text" id="lastName" placeholder="Mehta" class="alpha-only">
+                            <div class="error" id="lastNameError">Only alphabets allowed</div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="email" placeholder="your@email.com">
+                        <div class="error" id="emailError">Enter a valid email address</div>
+                    </div>
+                    <div class="form-group">
+                        <label>Service Interested In</label>
+                        <select id="service">
+                            <option value="">Select a service...</option>
+                            <option>Custom Software Development</option>
+                            <option>Cloud Architecture & DevOps</option>
+                            <option>AI & Machine Learning</option>
+                            <option>Mobile App Development</option>
+                            <option>Cybersecurity Solutions</option>
+                            <option>Data Engineering & Analytics</option>
+                        </select>
+                        <div class="error" id="serviceError">Please select a service</div>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea id="message" placeholder="Tell us about your project..."></textarea>
+                        <div class="error" id="messageError">Message should contain at least 10 characters</div>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (same as above) -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo"><img src="image.png" alt="Logo" class="logo-img"></a>
+                <p>Building next-generation digital solutions for businesses that dare to lead.</p>
+                <div class="footer-social">
+                    <a href="#" class="show-404-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="show-404-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" class="show-404-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="show-404-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                 <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="team.html">Our Team</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="services.html">Software Dev</a></li>
+                    <li><a href="services.html">Cloud & DevOps</a></li>
+                    <li><a href="services.html">AI / ML</a></li>
+                    <li><a href="services.html">Cybersecurity</a></li>
+                    <li><a href="services.html">Data Engineering & Analytics</a></li>
+                    <li><a href="services.html">Mobile App Development</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p style="color:var(--text-secondary);font-size:.92rem;">Stay updated with our latest tech insights.</p>
+                <div class="footer-newsletter">
+                    <input type="email" id="newsletterEmail" placeholder="your@email.com">
+                    <div class="error" id="newsletterError">Please enter a valid email address</div>
+                    <button onclick="subscribeNews()">Subscribe →</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2025 Stackly IT Solutions. All rights reserved.</span>
+            <span>Made with <i class="fas fa-heart" style="color:var(--accent-cyan)"></i> in Hyderabad, India</span>
+            <span>
+                <a href="#" class="show-404-link" style="color:var(--text-secondary)">Privacy</a> &nbsp;
+                <a href="#" class="show-404-link" style="color:var(--text-secondary)">Terms</a>
+            </span>
+        </div>
+    </footer>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMsg"></span>
+    </div>
+
+    <!-- SCROLL TOP -->
+    <button id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- 404 ERROR OVERLAY -->
+    <div id="errorOverlay" class="error-overlay">
+        <div class="error-content">
+            <h1>404</h1>
+            <p>Oops! The page you are looking for does not exist or has been moved.</p>
+            <button class="btn-primary" id="close404Btn">Go Back Home</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
